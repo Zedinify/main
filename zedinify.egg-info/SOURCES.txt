@@ -1,0 +1,11 @@
+pyproject.toml
+zedinify/__init__.py
+zedinify.egg-info/PKG-INFO
+zedinify.egg-info/SOURCES.txt
+zedinify.egg-info/dependency_links.txt
+zedinify.egg-info/top_level.txt
+zedinify/kolo_simple/__init__.py
+zedinify/kolo_simple/image_simple/__init__.py
+zedinify/kolo_simple/image_simple/example.png
+zedinify/kolo_simple/text_simple/__init__.py
+zedinify/kolo_simple/text_simple/example.txt

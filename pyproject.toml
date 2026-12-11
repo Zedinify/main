@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zedinify"
+version = "0.1.0"
+description = "A collection of simple sample resources for Python."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [
+    {name = "Ilia Sharifi"}
+]
+
+[tool.setuptools.packages.find]
+include = ["zedinify*"]
+
+[tool.setuptools.package-data]
+"zedinify.kolo_simple" = [
+    "text_simple/*.txt",
+    "image_simple/*.png"
+]
